@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/mach/mt6752/aio_otfp_m/magnetometer/akm09911-aio/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/mach/mt6752/aio_otfp_m/magnetometer/akm09911-aio/built-in.o drivers/misc/mediatek/mach/mt6752/aio_otfp_m/magnetometer/akm09911-aio/cust_mag.o 

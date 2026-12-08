@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/connectivity/conn_soc/common/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/connectivity/conn_soc/common/built-in.o drivers/misc/mediatek/connectivity/conn_soc/common/core/built-in.o drivers/misc/mediatek/connectivity/conn_soc/common/linux/built-in.o drivers/misc/mediatek/connectivity/conn_soc/common/mt6752/built-in.o 

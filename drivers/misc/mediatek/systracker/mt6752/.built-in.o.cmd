@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/systracker/mt6752/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/systracker/mt6752/built-in.o drivers/misc/mediatek/systracker/mt6752/systracker_platform.o 

@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/lcm/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/lcm/built-in.o drivers/misc/mediatek/lcm/mt65xx_lcm_list.o drivers/misc/mediatek/lcm/vvx10f008b00_wuxga_dsi_vdo/built-in.o 

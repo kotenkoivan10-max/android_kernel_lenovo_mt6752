@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/mach/mt6752/aio_otfp_m/sound/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/mach/mt6752/aio_otfp_m/sound/built-in.o drivers/misc/mediatek/mach/mt6752/aio_otfp_m/sound/yusu_android_speaker.o 

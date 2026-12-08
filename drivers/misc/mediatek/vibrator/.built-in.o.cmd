@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/vibrator/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/vibrator/built-in.o drivers/misc/mediatek/vibrator/vibrator_drv.o drivers/misc/mediatek/vibrator/mt6752/built-in.o 

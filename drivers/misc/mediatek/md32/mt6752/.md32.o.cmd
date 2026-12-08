@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/md32/mt6752/md32.o := aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/md32/mt6752/md32.o drivers/misc/mediatek/md32/mt6752/md32_helper.o drivers/misc/mediatek/md32/mt6752/md32_ipi.o drivers/misc/mediatek/md32/mt6752/md32_irq.o drivers/misc/mediatek/md32/mt6752/md32_ocd.o 

@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/magnetometer/akm09911-aio/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/magnetometer/akm09911-aio/built-in.o drivers/misc/mediatek/magnetometer/akm09911-aio/akm09911_aio.o 

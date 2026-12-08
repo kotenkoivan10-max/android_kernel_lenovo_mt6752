@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/eccci/mt6752/ccci.o := aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/eccci/mt6752/ccci.o drivers/misc/mediatek/eccci/mt6752/ccci_platform.o drivers/misc/mediatek/eccci/mt6752/cldma_platform.o drivers/misc/mediatek/eccci/mt6752/ccif_platform.o 

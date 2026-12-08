@@ -1,0 +1,1 @@
+cmd_drivers/input/touchscreen/mediatek/GT9XXTB_hotknot/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/input/touchscreen/mediatek/GT9XXTB_hotknot/built-in.o drivers/input/touchscreen/mediatek/GT9XXTB_hotknot/goodix_tool.o drivers/input/touchscreen/mediatek/GT9XXTB_hotknot/gt9xx_driver.o drivers/input/touchscreen/mediatek/GT9XXTB_hotknot/gt9xx_update.o 

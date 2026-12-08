@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/gpio/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/gpio/built-in.o drivers/misc/mediatek/gpio/mt_gpio_core.o drivers/misc/mediatek/gpio/mt6752/built-in.o 

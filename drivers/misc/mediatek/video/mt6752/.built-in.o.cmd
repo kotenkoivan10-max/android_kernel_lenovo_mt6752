@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/video/mt6752/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/video/mt6752/built-in.o drivers/misc/mediatek/video/mt6752/dispsys/built-in.o drivers/misc/mediatek/video/mt6752/videox/built-in.o 

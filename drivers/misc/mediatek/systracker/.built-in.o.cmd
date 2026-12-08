@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/systracker/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/systracker/built-in.o drivers/misc/mediatek/systracker/systracker_interface.o drivers/misc/mediatek/systracker/mt6752/built-in.o drivers/misc/mediatek/systracker/backtrace_64bit.o 

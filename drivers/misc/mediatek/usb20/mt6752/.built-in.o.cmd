@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/usb20/mt6752/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/usb20/mt6752/built-in.o drivers/misc/mediatek/usb20/mt6752/usb20.o drivers/misc/mediatek/usb20/mt6752/usb20_phy.o drivers/misc/mediatek/usb20/mt6752/usb20_host.o 

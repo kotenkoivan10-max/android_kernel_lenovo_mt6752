@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/power_gs/mt6752/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/power_gs/mt6752/built-in.o drivers/misc/mediatek/power_gs/mt6752/mt_power_gs.o drivers/misc/mediatek/power_gs/mt6752/mt_power_gs_6325_array.o drivers/misc/mediatek/power_gs/mt6752/mt_power_gs_suspend.o 

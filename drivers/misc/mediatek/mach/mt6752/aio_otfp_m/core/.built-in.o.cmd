@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/mach/mt6752/aio_otfp_m/core/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/mach/mt6752/aio_otfp_m/core/built-in.o drivers/misc/mediatek/mach/mt6752/aio_otfp_m/core/board.o 

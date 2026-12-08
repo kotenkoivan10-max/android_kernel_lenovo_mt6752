@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/btif/mt6752/btif_hal.o := aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/btif/mt6752/btif_hal.o drivers/misc/mediatek/btif/mt6752/hal_btif.o drivers/misc/mediatek/btif/mt6752/hal_btif_dma.o 

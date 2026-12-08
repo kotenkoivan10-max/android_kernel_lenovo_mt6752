@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/lcm/vvx10f008b00_wuxga_dsi_vdo/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/lcm/vvx10f008b00_wuxga_dsi_vdo/built-in.o drivers/misc/mediatek/lcm/vvx10f008b00_wuxga_dsi_vdo/vvx10f008b00_wuxga_dsi_vdo.o 

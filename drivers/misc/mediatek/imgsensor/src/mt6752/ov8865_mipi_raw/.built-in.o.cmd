@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/imgsensor/src/mt6752/ov8865_mipi_raw/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/imgsensor/src/mt6752/ov8865_mipi_raw/built-in.o drivers/misc/mediatek/imgsensor/src/mt6752/ov8865_mipi_raw/ov8865mipiraw_Sensor.o 

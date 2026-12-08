@@ -1,0 +1,1 @@
+cmd_drivers/misc/mediatek/cam_cal/src/mt6752/ov13850sunny_eeprom/built-in.o :=  aarch64-linux-gnu-ld -EL   -r -o drivers/misc/mediatek/cam_cal/src/mt6752/ov13850sunny_eeprom/built-in.o drivers/misc/mediatek/cam_cal/src/mt6752/ov13850sunny_eeprom/ov13850sunny_otp.o 
