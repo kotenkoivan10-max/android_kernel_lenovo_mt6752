@@ -1,3 +1,4 @@
+HOST_EXTRACFLAGS += -fcommon
 # scripts/dtc makefile
 
 hostprogs-y	:= dtc
