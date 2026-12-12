@@ -87,7 +87,7 @@ ifeq ($(MTK_PLATFORM),mt6735)
 endif
 
 DRVGEN_FILE_LIST := $(addprefix $(DRVGEN_OUT)/,$(ALL_DRVGEN_FILE))
-DRVGEN_TOOL := $(PWD)/tools/dct/DrvGen
+DRVGEN_TOOL := $(srctree)/tools/dct/DrvGen
 DWS_FILE := $(PWD)/$(DRVGEN_PATH)/codegen.dws
 DRVGEN_PREBUILT_PATH := $(PWD)/$(DRVGEN_PATH)
 DRVGEN_PREBUILT_CHECK := $(filter-out $(wildcard $(addprefix $(DRVGEN_PREBUILT_PATH)/,$(ALL_DRVGEN_FILE))),$(addprefix $(DRVGEN_PREBUILT_PATH)/,$(ALL_DRVGEN_FILE)))
