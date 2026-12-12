@@ -219,5 +219,5 @@ void tpd_button_setting(int keycnt, void *keys, void *keys_dim)
 /* #endif */
 
 int tp_button_flag = 0;
-int get_array_flag = 0;
+// int get_array_flag = 0;
 

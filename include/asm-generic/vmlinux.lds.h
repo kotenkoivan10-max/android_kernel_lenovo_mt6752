@@ -50,3 +50,37 @@
 #define MEM_DISCARD(sec) *(.mem##sec)
 #define DEV_DISCARD(sec) *(.dev##sec)
 #define CPU_DISCARD(sec) *(.cpu##sec)
+
+#ifndef BUG_TABLE
+#define BUG_TABLE
+#endif
+#ifndef TRACEDATA
+#define TRACEDATA
+#endif
+#ifndef SECURITY_INIT
+#define SECURITY_INIT
+#endif
+#ifndef LIKELY_PROFILE
+#define LIKELY_PROFILE()
+#endif
+#ifndef BRANCH_PROFILE
+#define BRANCH_PROFILE()
+#endif
+#ifndef TRACE_PRINTKS
+#define TRACE_PRINTKS()
+#endif
+#ifndef FTRACE_EVENTS
+#define FTRACE_EVENTS()
+#endif
+#ifndef TRACE_SYSCALLS
+#define TRACE_SYSCALLS()
+#endif
+#ifndef KPROBE_BLACKLIST
+#define KPROBE_BLACKLIST()
+#endif
+#ifndef MCOUNT_REC
+#define MCOUNT_REC()
+#endif
+#ifndef KERNEL_CTORS
+#define KERNEL_CTORS()
+#endif
