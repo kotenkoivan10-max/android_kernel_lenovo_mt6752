@@ -1,4 +1,4 @@
-cmd_scripts/dtc/fstree.o := gcc -Wp,-MD,scripts/dtc/.fstree.o.d -fcommon    -Iscripts/dtc -Iscripts/dtc/libfdt -c -o scripts/dtc/fstree.o scripts/dtc/fstree.c
+cmd_scripts/dtc/fstree.o := gcc -Wp,-MD,scripts/dtc/.fstree.o.d -fcommon   -fcommon -fcommon -Iscripts/dtc -Iscripts/dtc/libfdt -c -o scripts/dtc/fstree.o scripts/dtc/fstree.c
 
 source_scripts/dtc/fstree.o := scripts/dtc/fstree.c
 

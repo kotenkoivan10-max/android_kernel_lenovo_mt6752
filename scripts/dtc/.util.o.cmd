@@ -1,4 +1,4 @@
-cmd_scripts/dtc/util.o := gcc -Wp,-MD,scripts/dtc/.util.o.d -fcommon    -Iscripts/dtc -Iscripts/dtc/libfdt -c -o scripts/dtc/util.o scripts/dtc/util.c
+cmd_scripts/dtc/util.o := gcc -Wp,-MD,scripts/dtc/.util.o.d -fcommon   -fcommon -fcommon -Iscripts/dtc -Iscripts/dtc/libfdt -c -o scripts/dtc/util.o scripts/dtc/util.c
 
 source_scripts/dtc/util.o := scripts/dtc/util.c
 
